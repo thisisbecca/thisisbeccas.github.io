@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 6' shape-rendering='crispEdges'><path fill='%23ef6fa4' d='M1 0h2v1h1V0h2v1h1v2H6v1H5v1H4v1H3V5H2V4H1V3H0V1h1z'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header id="nav"></header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1 data-text="name"></h1>
+        <p class="role" data-text="role"></p>
+        <p class="lead" data-text="intro"></p>
+        <p class="actions">
+          <a class="btn" href="projects.html">See my projects</a>
+          <a class="btn ghost" href="contact.html">Say hello</a>
+        </p>
+      </div>
+      <div class="editor">
+        <div class="bar"><i></i><i></i><i></i><span>about-me.js</span></div>
+        <pre id="code" aria-label="A short code snippet describing me"></pre>
+      </div>
+    </section>
+    <section>
+      <div class="row"><h2>Latest work</h2><a href="projects.html">All projects</a></div>
+      <div class="grid" id="latest"></div>
+      <p class="note" id="note"></p>
+    </section>
+  </main>
+  <footer id="foot"></footer>
+  <noscript><p style="padding:2rem">Please turn on JavaScript to view this portfolio.</p></noscript>
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
